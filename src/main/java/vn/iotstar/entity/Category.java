@@ -26,6 +26,9 @@ public class Category implements Serializable {
 
     @OneToMany(mappedBy = "category")
     private List<Video> videos;
+    
+    @OneToMany(mappedBy = "category", cascade = CascadeType.ALL)
+    private List<Product> products;
 
     public Category() {}
 

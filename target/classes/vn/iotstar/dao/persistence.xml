@@ -3,7 +3,7 @@
     <persistence-unit name="jpa-hibernate-mysql" transaction-type="RESOURCE_LOCAL">
         <class>vn.iotstar.entity.Category</class>
         <class>vn.iotstar.entity.Video</class>
-        
+        <class>vn.iotstar.entity.User</class>
         <properties>
            
             <property name="jakarta.persistence.jdbc.url" value="jdbc:sqlserver://localhost;instanceName=SQLEXPRESS01;databaseName=jakartaJPA;encrypt=true;trustServerCertificate=true;" />
