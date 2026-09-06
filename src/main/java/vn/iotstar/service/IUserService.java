@@ -9,4 +9,5 @@ public interface IUserService {
     void updatePassword(String email, String newPassword);
     User findByEmail(String email);
     User findByUsername(String username);
+    void updateUser(User user);
 }

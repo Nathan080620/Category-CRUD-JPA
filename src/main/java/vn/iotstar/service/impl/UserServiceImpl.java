@@ -35,6 +35,12 @@ public class UserServiceImpl implements IUserService {
         return false;
     }
 
+    
+    @Override
+    public void updateUser(User user) {
+        userDao.update(user);
+    }
+    
     @Override
     public User login(String username, String password) {
         User user = userDao.findByUsername(username);

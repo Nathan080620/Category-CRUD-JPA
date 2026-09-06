@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <!-- Áp dụng template chung cho các trang trong /admin/ hoặc các trang khác -->
+    <mapping path="/admin/*" decorator="/common/admin-layout.jsp"/>
+    <mapping path="/*" decorator="/common/web-layout.jsp"/>
+    
+    <!-- Loại trừ các trang không muốn bọc layout template -->
+    <mapping path="/login" exclude="true"/>
+    <mapping path="/register" exclude="true"/>
+    <mapping path="/verify-otp" exclude="true"/>
+</sitemesh>
