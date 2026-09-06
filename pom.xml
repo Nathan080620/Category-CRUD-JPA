@@ -34,6 +34,13 @@
             <version>3.0.1</version>
         </dependency>
 
+        <!-- Jakarta Mail API để gửi email OTP -->
+        <dependency>
+            <groupId>com.sun.mail</groupId>
+            <artifactId>jakarta.mail</artifactId>
+            <version>2.0.1</version>
+        </dependency>
+
         <!-- Hibernate Core -->
         <dependency>
             <groupId>org.hibernate</groupId>
@@ -72,14 +79,6 @@
             <version>1.18.30</version>
             <scope>provided</scope>
         </dependency>
-        
-        <!-- Jakarta Mail API để gửi email OTP -->
-        <dependency>
-            <groupId>com.sun.mail</groupId>
-            <artifactId>jakarta.mail</artifactId>
-            <version>2.0.1</version>
-        </dependency>
-        
     </dependencies>
 
     <build>

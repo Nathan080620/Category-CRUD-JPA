@@ -6,18 +6,15 @@ import java.util.Properties;
 import java.util.Random;
 
 public class EmailUtil {
-    
-    // Hàm tạo mã OTP ngẫu nhiên 6 chữ số
     public static String generateOTP() {
         Random random = new Random();
         int otp = 100000 + random.nextInt(900000);
         return String.valueOf(otp);
     }
 
-    // Hàm gửi email
     public static boolean sendEmail(String toEmail, String subject, String messageText) {
-        final String fromEmail = "your_email@gmail.com"; // Thay bằng email của bạn
-        final String password = "your_app_password";   // Thay bằng App Password của Gmail
+        final String fromEmail = "your_email@gmail.com"; // Thay email thực tế của bạn
+        final String password = "your_app_password";   // Thay App Password 16 ký tự của Gmail
 
         Properties props = new Properties();
         props.put("mail.smtp.auth", "true");
